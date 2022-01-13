@@ -1,0 +1,7 @@
+- Download the the project zip file.
+- Extract the files to your computer
+- open cmd on the directory that you saved the project in.
+- Write the next command: java -jar "enter the full path of the Ex4_Server_0.0.jar" "enter case from 0 to 15"
+- open another cmd on the directory that you saved the project in.
+- Write the next command: java -jar "enter the full path of the Ex4.jar"
+- Enjoy!
